@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:29:41.331579+00:00",
+  "generated_at": "2026-11-29T15:31:18.245263+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 85,
+          "show_count": 84,
           "shows": [
-            {
-              "artist": "Oden & Fatzo Live",
-              "show_date": "2026-11-28",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/oden-fatzo-live-the-independent-tickets/14330754"
-            },
             {
               "artist": "UNKLE",
               "show_date": "2026-11-30",
@@ -102,6 +95,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/the-bobby-lees-the-independent-tickets/14911093"
+            },
+            {
+              "artist": "the olllam",
+              "show_date": "2026-12-12",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/the-olllam-the-independent-tickets/15016313"
             }
           ]
         },
@@ -148,15 +148,8 @@
           "cover": "assets/covers/the-chapel-sf.jpg",
           "calendar_url": "https://thechapelsf.com/music/",
           "stale": false,
-          "show_count": 14,
+          "show_count": 13,
           "shows": [
-            {
-              "artist": "Petty Theft",
-              "show_date": "2026-11-28",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA77jZ"
-            },
             {
               "artist": "Buck Meek",
               "show_date": "2026-12-07",
@@ -233,6 +226,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZY06"
+            },
+            {
+              "artist": "Helena Deland",
+              "show_date": "2027-03-18",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA748o"
             }
           ]
         },
@@ -245,15 +245,8 @@
           "cover": "assets/covers/great-american-music-hall-sf.jpg",
           "calendar_url": "https://gamh.com/calendar/",
           "stale": false,
-          "show_count": 18,
+          "show_count": 17,
           "shows": [
-            {
-              "artist": "Zepparella",
-              "show_date": "2026-11-28",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Qd"
-            },
             {
               "artist": "John Zorn",
               "show_date": "2026-12-06",
@@ -330,6 +323,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Q8"
+            },
+            {
+              "artist": "Anna von Hausswolff",
+              "show_date": "2027-01-09",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-U36"
             }
           ]
         },
@@ -397,15 +397,8 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 16,
+          "show_count": 15,
           "shows": [
-            {
-              "artist": "Fleetwood Macram\u00e9",
-              "show_date": "2026-11-28",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/fleetwood-macram-bimbos-365-club-tickets/14997793"
-            },
             {
               "artist": "The Womack Sisters",
               "show_date": "2026-12-02",
@@ -486,6 +479,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/super-diamond-bimbos-365-club-tickets/15057163"
+            },
+            {
+              "artist": "Eliza McLamb",
+              "show_date": "2027-02-01",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/vansire-eliza-mclamb-bimbos-365-club-tickets/14276544"
             }
           ]
         },
@@ -498,15 +498,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 40,
+          "show_count": 39,
           "shows": [
-            {
-              "artist": "Mikey Vee, Lyka B, Solus The Happy Human",
-              "show_date": "2026-11-28",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/mikey-vee-lyka-b-solus-brick-and-mortar-music-hall-tickets/14361294"
-            },
             {
               "artist": "Gorilla Glue & Lil Nakur",
               "show_date": "2026-12-01",
@@ -585,6 +578,13 @@
               "show_time": "19:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/bay-area-bands-winter-showcase-brick-and-mortar-music-hall-tickets/15065073"
+            },
+            {
+              "artist": "Soos + benten",
+              "show_date": "2026-12-15",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/soos-benten-brick-and-mortar-music-hall-tickets/14409364"
             }
           ]
         },
@@ -597,22 +597,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 37,
+          "show_count": 35,
           "shows": [
-            {
-              "artist": "Cartoon Hearts/ Amity St./ Trip Drive/ Zacc & The Scissorlips",
-              "show_date": "2026-11-28",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/cartoon-hearts-amity-st-trip-neck-of-the-woods-tickets/14439714"
-            },
-            {
-              "artist": "Thus Spoke Zarathustra/ Destroy All! Humans/ What I Bleed Is Yours/ Fall of the King",
-              "show_date": "2026-11-28",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/thus-spoke-zarathustra-destroy-all-neck-of-the-woods-tickets/14377964"
-            },
             {
               "artist": "Karaoke Tuesday",
               "show_date": "2026-12-01",
@@ -682,6 +668,20 @@
               "show_time": "19:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/pig-city-pos-mob-straggler-neck-of-the-woods-tickets/14402334"
+            },
+            {
+              "artist": "Sleepwalk/ Drought/ No Lights Caged View",
+              "show_date": "2026-12-11",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/sleepwalk-drought-no-lights-caged-neck-of-the-woods-tickets/14315884"
+            },
+            {
+              "artist": "Daine/ Eilish Constance",
+              "show_date": "2026-12-12",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/daine-eilish-constance-neck-of-the-woods-tickets/15030973"
             }
           ]
         }
