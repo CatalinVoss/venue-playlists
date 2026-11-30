@@ -8547,5 +8547,40 @@
       "name": "Halfway (Acoustic) feat. Hotel Fiction",
       "artist": "Hotel Fiction"
     }
-  ]
+  ],
+  "Dogpark": [
+    {
+      "uri": "spotify:track:4cEC3ENYWqhXjOtmvCSxij",
+      "name": "Don\u2019t Lie",
+      "artist": "Dogpark"
+    },
+    {
+      "uri": "spotify:track:28Ax0ZKpA7n5yh0xe9Bhio",
+      "name": "September",
+      "artist": "Dogpark"
+    },
+    {
+      "uri": "spotify:track:4v0v57Zsz8RodVBT4OId4F",
+      "name": "Breaking In Brooklyn",
+      "artist": "Dogpark"
+    }
+  ],
+  "Winyah": [
+    {
+      "uri": "spotify:track:3nklyEsLhtJ9dumKuI3j0B",
+      "name": "Lot To Learn",
+      "artist": "Winyah"
+    },
+    {
+      "uri": "spotify:track:0iWj8ZBwfZ8hZEYzv9yffF",
+      "name": "Feel It All Again",
+      "artist": "Winyah"
+    },
+    {
+      "uri": "spotify:track:6l7xSuLBkM9ywCMDoItglj",
+      "name": "Spinning",
+      "artist": "Winyah"
+    }
+  ],
+  "Torpedo Wharf + Otoliths + Send for Help": []
 }

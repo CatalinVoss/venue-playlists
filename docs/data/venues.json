@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:31:18.245263+00:00",
+  "generated_at": "2026-11-30T19:09:57.623173+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 84,
+          "show_count": 85,
           "shows": [
             {
               "artist": "UNKLE",
@@ -356,7 +356,7 @@
               "show_date": "2026-12-08",
               "show_time": "20:00:00",
               "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/why-with-kitty-ray-swedish-american-hall-tickets/15003283"
+              "ticket_url": "https://www.ticketweb.com/event/why-with-kitty-ray-sold-swedish-american-hall-tickets/15003283"
             },
             {
               "artist": "Taba Chake (POSTPONED)",
@@ -397,7 +397,7 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 15,
+          "show_count": 16,
           "shows": [
             {
               "artist": "The Womack Sisters",
@@ -597,7 +597,7 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 35,
+          "show_count": 36,
           "shows": [
             {
               "artist": "Karaoke Tuesday",
