@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:09:57.623173+00:00",
+  "generated_at": "2026-12-02T02:25:07.138983+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 85,
+          "show_count": 87,
           "shows": [
-            {
-              "artist": "UNKLE",
-              "show_date": "2026-11-30",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/unkle-the-independent-tickets/14322434"
-            },
             {
               "artist": "The Buttertones",
               "show_date": "2026-12-02",
@@ -102,6 +95,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/the-olllam-the-independent-tickets/15016313"
+            },
+            {
+              "artist": "Swervedriver",
+              "show_date": "2026-12-13",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/swervedriver-raise-at-35-the-independent-tickets/14914723"
             }
           ]
         },
@@ -397,7 +397,7 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 16,
+          "show_count": 17,
           "shows": [
             {
               "artist": "The Womack Sisters",
@@ -501,13 +501,6 @@
           "show_count": 39,
           "shows": [
             {
-              "artist": "Gorilla Glue & Lil Nakur",
-              "show_date": "2026-12-01",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/gorilla-glue-lil-nakur-brick-and-mortar-music-hall-tickets/14437764?REFERRAL_ID=tmfeed"
-            },
-            {
               "artist": "The Kilans",
               "show_date": "2026-12-02",
               "show_time": "20:00:00",
@@ -585,6 +578,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/soos-benten-brick-and-mortar-music-hall-tickets/14409364"
+            },
+            {
+              "artist": "rexv2 \u2014 Baby Houston Tour",
+              "show_date": "2026-12-16",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/rexv2-baby-houston-tour-brick-and-mortar-music-hall-tickets/15052713"
             }
           ]
         },
@@ -597,15 +597,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 36,
+          "show_count": 35,
           "shows": [
-            {
-              "artist": "Karaoke Tuesday",
-              "show_date": "2026-12-01",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227584"
-            },
             {
               "artist": "Open Mic Night",
               "show_date": "2026-12-02",
@@ -682,6 +675,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/daine-eilish-constance-neck-of-the-woods-tickets/15030973"
+            },
+            {
+              "artist": "AFTER PARTY FOR DAINE",
+              "show_date": "2026-12-12",
+              "show_time": "22:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/after-party-for-daine-neck-of-the-woods-tickets/15067293"
             }
           ]
         }

@@ -8582,5 +8582,57 @@
       "artist": "Winyah"
     }
   ],
-  "Torpedo Wharf + Otoliths + Send for Help": []
+  "Torpedo Wharf + Otoliths + Send for Help": [],
+  "Electric Feels": [],
+  "Camel Power Club": [
+    {
+      "uri": "spotify:track:3cY2nHVVX2ZER1ttxGzLav",
+      "name": "Fisher",
+      "artist": "Camel Power Club"
+    },
+    {
+      "uri": "spotify:track:3IRON3rRIf2WJwejIbaehd",
+      "name": "Oboe",
+      "artist": "Camel Power Club"
+    },
+    {
+      "uri": "spotify:track:4Q3qYYDp4Ix9aqtqixQ1Wj",
+      "name": "Kaffeklubben",
+      "artist": "Camel Power Club"
+    }
+  ],
+  "Snail Mail": [
+    {
+      "uri": "spotify:track:5JX6gZ5mOASumPrU1JbfbV",
+      "name": "Pristine",
+      "artist": "Snail Mail"
+    },
+    {
+      "uri": "spotify:track:7B0uWqVjMySfDKhtZghBkO",
+      "name": "Heat Wave",
+      "artist": "Snail Mail"
+    },
+    {
+      "uri": "spotify:track:1Sqf9ZH0YZoWx6CrxCKYie",
+      "name": "Speaking Terms",
+      "artist": "Snail Mail"
+    }
+  ],
+  "The Naked Brothers Band": [
+    {
+      "uri": "spotify:track:75hGPTpejfWQM8zDW9d9U8",
+      "name": "If That's Not Love",
+      "artist": "The Naked Brothers Band"
+    },
+    {
+      "uri": "spotify:track:5trklq7tHVMmypoQbQtUB5",
+      "name": "I'll Do Anything",
+      "artist": "The Naked Brothers Band"
+    },
+    {
+      "uri": "spotify:track:1ruvKo9MvQsdJUmEi7rPgN",
+      "name": "Beautiful Eyes",
+      "artist": "The Naked Brothers Band"
+    }
+  ]
 }
