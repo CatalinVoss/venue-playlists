@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:25:07.138983+00:00",
+  "generated_at": "2026-12-03T07:16:24.410539+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 87,
+          "show_count": 88,
           "shows": [
-            {
-              "artist": "The Buttertones",
-              "show_date": "2026-12-02",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/the-buttertones-the-independent-tickets/14308734"
-            },
             {
               "artist": "MEEK",
               "show_date": "2026-12-03",
@@ -102,6 +95,15 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/swervedriver-raise-at-35-the-independent-tickets/14914723"
+            },
+            {
+              "artist": "Willi Carlisle",
+              "show_date": "2026-12-14",
+              "show_time": "20:00:00",
+              "support_acts": [
+                "Amelia Day"
+              ],
+              "ticket_url": "https://www.ticketweb.com/event/willi-carlisle-the-independent-tickets/14249684"
             }
           ]
         },
@@ -342,7 +344,7 @@
           "cover": "assets/covers/swedish-american-hall-sf.jpg",
           "calendar_url": "https://swedishamericanhall.com/",
           "stale": false,
-          "show_count": 6,
+          "show_count": 7,
           "shows": [
             {
               "artist": "Elijah Fox",
@@ -385,6 +387,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/sarah-julia-2027-swedish-american-hall-tickets/14379054"
+            },
+            {
+              "artist": "Meldrop",
+              "show_date": "2027-03-30",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/meldrop-swedish-american-hall-tickets/15079653"
             }
           ]
         },
@@ -397,15 +406,8 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 17,
+          "show_count": 16,
           "shows": [
-            {
-              "artist": "The Womack Sisters",
-              "show_date": "2026-12-02",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bimbos-365-club-tickets/14285144"
-            },
             {
               "artist": "The Womack Sisters",
               "show_date": "2026-12-03",
@@ -486,6 +488,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/vansire-eliza-mclamb-bimbos-365-club-tickets/14276544"
+            },
+            {
+              "artist": "rum.gold",
+              "show_date": "2027-02-05",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/galdive-x-rumgold-a-friend-bimbos-365-club-tickets/14414084"
             }
           ]
         },
@@ -500,13 +509,6 @@
           "stale": false,
           "show_count": 39,
           "shows": [
-            {
-              "artist": "The Kilans",
-              "show_date": "2026-12-02",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/the-kilans-could-you-brick-and-mortar-music-hall-tickets/15040833"
-            },
             {
               "artist": "Sunshine Benzie",
               "show_date": "2026-12-03",
@@ -538,11 +540,11 @@
               "ticket_url": "https://www.ticketweb.com/event/geordie-kieffer-brick-mortar-music-hall-tickets/14292004?REFERRAL_ID=tmfeed"
             },
             {
-              "artist": "Kumo 99",
+              "artist": "Kumo 99, Begging Dog",
               "show_date": "2026-12-08",
               "show_time": "20:00:00",
               "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/kumo-99-brick-and-mortar-music-hall-tickets/14341324"
+              "ticket_url": "https://www.ticketweb.com/event/kumo-99-begging-dog-brick-and-mortar-music-hall-tickets/14341324"
             },
             {
               "artist": "Father of Peace",
@@ -585,6 +587,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/rexv2-baby-houston-tour-brick-and-mortar-music-hall-tickets/15052713"
+            },
+            {
+              "artist": "Ignite",
+              "show_date": "2026-12-17",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/ignite-year-of-the-brick-and-mortar-music-hall-tickets/14367794"
             }
           ]
         },
@@ -597,15 +606,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 35,
+          "show_count": 34,
           "shows": [
-            {
-              "artist": "Open Mic Night",
-              "show_date": "2026-12-02",
-              "show_time": "19:30:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-the-woods-tickets/14032834"
-            },
             {
               "artist": "2th/ A Brief Memoir/ A Mourning In Heaven/ Softsnag/ County Fair",
               "show_date": "2026-12-03",
@@ -682,6 +684,13 @@
               "show_time": "22:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/after-party-for-daine-neck-of-the-woods-tickets/15067293"
+            },
+            {
+              "artist": "Karaoke Tuesday",
+              "show_date": "2026-12-15",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227304"
             }
           ]
         }

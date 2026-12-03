@@ -8634,5 +8634,90 @@
       "name": "Beautiful Eyes",
       "artist": "The Naked Brothers Band"
     }
+  ],
+  "Empress of": [
+    {
+      "uri": "spotify:track:1p2TWJxUlHE5JR0sE6E1d7",
+      "name": "Best to You",
+      "artist": "Empress Of"
+    },
+    {
+      "uri": "spotify:track:1zJfL6iG9Hr6WxRwUKVCKQ",
+      "name": "When I'm With Him",
+      "artist": "Empress Of"
+    },
+    {
+      "uri": "spotify:track:7ETxvXQ5oWFRfAfaIEimAG",
+      "name": "Wild Girl - Paul Woolford Remix",
+      "artist": "Empress Of"
+    }
+  ],
+  "Beach Weather": [
+    {
+      "uri": "spotify:track:7DbdUf8aHSYoliSjO6LZv6",
+      "name": "Sex, Drugs, Etc.",
+      "artist": "Beach Weather"
+    },
+    {
+      "uri": "spotify:track:6SWVr6T3yQS6gZ9gQHrr2b",
+      "name": "Sex, Drugs, Etc. - Sped Up Version",
+      "artist": "Beach Weather"
+    },
+    {
+      "uri": "spotify:track:1zKnyGMHUfR8zAzBJRpz5w",
+      "name": "High In Low Places",
+      "artist": "Beach Weather"
+    }
+  ],
+  "Meldrop": [
+    {
+      "uri": "spotify:track:421MM9FumdRyEjEmbGYkJW",
+      "name": "Goodman",
+      "artist": "Meldrop"
+    },
+    {
+      "uri": "spotify:track:3VLdHesHpCfUwqeMKQs9xU",
+      "name": "Reggie '93",
+      "artist": "Meldrop"
+    },
+    {
+      "uri": "spotify:track:6VIna3RaJVik6KijccWrLX",
+      "name": "Tuncap",
+      "artist": "Meldrop"
+    }
+  ],
+  "Kumo 99, Begging Dog": [
+    {
+      "uri": "spotify:track:3crNbiAuvrbxCuW7QG3PRi",
+      "name": "Gomi",
+      "artist": "Kumo 99"
+    },
+    {
+      "uri": "spotify:track:0hfuzK5CUoQGibgGMO8rOD",
+      "name": "Gelus",
+      "artist": "Kumo 99"
+    },
+    {
+      "uri": "spotify:track:2FodpKCQCcfD4LpCj0CsgI",
+      "name": "Memory w/out Pain",
+      "artist": "Kumo 99"
+    }
+  ],
+  "Forever Grey \u2014 A Silence Like Eternity Tour": [
+    {
+      "uri": "spotify:track:4eU2yAaJ64J2oft5pl8vwk",
+      "name": "Lost in a Moment",
+      "artist": "Forever Grey"
+    },
+    {
+      "uri": "spotify:track:3BMBp3Ope7onUWMUCyZ2ok",
+      "name": "The Style Is Death",
+      "artist": "Forever Grey"
+    },
+    {
+      "uri": "spotify:track:319vT8EilMlfyiVaNkmLvc",
+      "name": "Labor of Death",
+      "artist": "Forever Grey"
+    }
   ]
 }
