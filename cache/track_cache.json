@@ -8719,5 +8719,85 @@
       "name": "Labor of Death",
       "artist": "Forever Grey"
     }
+  ],
+  "Rikas": [
+    {
+      "uri": "spotify:track:5fewYZz1bCsj72vjSwSxzq",
+      "name": "Last Train to London",
+      "artist": "Rikas"
+    },
+    {
+      "uri": "spotify:track:3MJGcBbiSjoaGJzQy7awn5",
+      "name": "Passenger",
+      "artist": "Rikas"
+    },
+    {
+      "uri": "spotify:track:2SOOBnWrWkLAhWO6OcG6GH",
+      "name": "Goodnight Tonight",
+      "artist": "Rikas"
+    }
+  ],
+  "Butcher Brown": [
+    {
+      "uri": "spotify:track:3wUH2P8np4reXGLmHtBNR2",
+      "name": "Tidal Wave",
+      "artist": "Butcher Brown"
+    },
+    {
+      "uri": "spotify:track:3TDMidjyUiBpNfBL1gc9Mh",
+      "name": "Hold You [Feat. Victoria Victoria]",
+      "artist": "Butcher Brown"
+    },
+    {
+      "uri": "spotify:track:3bu1QWVTHxXJfNYLiMYm8j",
+      "name": "Git Along",
+      "artist": "Butcher Brown"
+    }
+  ],
+  "Tony Jupiter, Chicano Mosh": [
+    {
+      "uri": "spotify:track:6nrWlr4Y4haQdSMrOR8WWz",
+      "name": "cucuy",
+      "artist": "Chicano Mosh"
+    },
+    {
+      "uri": "spotify:track:5xyvLtXJASL3PcEY5aJGfh",
+      "name": "como yo",
+      "artist": "Chicano Mosh"
+    },
+    {
+      "uri": "spotify:track:5uGYzyfMQoGxkbyGQ6MDRW",
+      "name": "lurch",
+      "artist": "Chicano Mosh"
+    }
+  ],
+  "Computer Kill & Future Nobodies": [
+    {
+      "uri": "spotify:track:6pM9HULclGGrh9xPhU2TWV",
+      "name": "Haunted",
+      "artist": "Computer Kill"
+    },
+    {
+      "uri": "spotify:track:4xDrxLWMb5V0fb3aFsbylt",
+      "name": "Trouble",
+      "artist": "Computer Kill"
+    },
+    {
+      "uri": "spotify:track:2Yc0ANfb9gNn8nudscEik2",
+      "name": "Not Normal",
+      "artist": "Computer Kill"
+    }
+  ],
+  "Slow Joy/ aWannabe/ Trip Dive": [
+    {
+      "uri": "spotify:track:3gOtEuythFVWsQ5jPhlwns",
+      "name": "M0V!ES",
+      "artist": "aWannabe"
+    },
+    {
+      "uri": "spotify:track:3kdC4qXqa9o1HoIjU30B8k",
+      "name": "what....",
+      "artist": "aWannabe"
+    }
   ]
 }

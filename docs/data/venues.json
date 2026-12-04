@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:16:24.410539+00:00",
+  "generated_at": "2026-12-04T14:49:35.115458+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 88,
+          "show_count": 89,
           "shows": [
-            {
-              "artist": "MEEK",
-              "show_date": "2026-12-03",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/meek-the-independent-tickets/14941923"
-            },
             {
               "artist": "Nirosta Steel",
               "show_date": "2026-12-04",
@@ -104,6 +97,13 @@
                 "Amelia Day"
               ],
               "ticket_url": "https://www.ticketweb.com/event/willi-carlisle-the-independent-tickets/14249684"
+            },
+            {
+              "artist": "Labiahead - California Tour 2026 - 2 Nights!",
+              "show_date": "2026-12-15",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/labiahead-california-tour-the-independent-tickets/14320784"
             }
           ]
         },
@@ -344,15 +344,8 @@
           "cover": "assets/covers/swedish-american-hall-sf.jpg",
           "calendar_url": "https://swedishamericanhall.com/",
           "stale": false,
-          "show_count": 7,
+          "show_count": 6,
           "shows": [
-            {
-              "artist": "Elijah Fox",
-              "show_date": "2026-12-03",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/elijah-fox-trio-tour-ft-swedish-american-hall-tickets/14314314"
-            },
             {
               "artist": "Why?",
               "show_date": "2026-12-08",
@@ -408,13 +401,6 @@
           "stale": false,
           "show_count": 16,
           "shows": [
-            {
-              "artist": "The Womack Sisters",
-              "show_date": "2026-12-03",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/the-womack-sisters-dj-harry-bimbos-365-club-tickets/15035463"
-            },
             {
               "artist": "Squirrel Nut Zippers",
               "show_date": "2026-12-06",
@@ -495,6 +481,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/galdive-x-rumgold-a-friend-bimbos-365-club-tickets/14414084"
+            },
+            {
+              "artist": "Marian Hill",
+              "show_date": "2027-03-01",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/marian-hill-act-two-the-bimbos-365-club-tickets/14312474"
             }
           ]
         },
@@ -509,13 +502,6 @@
           "stale": false,
           "show_count": 39,
           "shows": [
-            {
-              "artist": "Sunshine Benzie",
-              "show_date": "2026-12-03",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/sunshine-benzie-brick-and-mortar-music-hall-tickets/14375284"
-            },
             {
               "artist": "Nightmare of You",
               "show_date": "2026-12-04",
@@ -594,6 +580,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/ignite-year-of-the-brick-and-mortar-music-hall-tickets/14367794"
+            },
+            {
+              "artist": "Nueve Lio",
+              "show_date": "2026-12-18",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music-hall-tickets/14380444"
             }
           ]
         },
@@ -606,15 +599,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 34,
+          "show_count": 33,
           "shows": [
-            {
-              "artist": "2th/ A Brief Memoir/ A Mourning In Heaven/ Softsnag/ County Fair",
-              "show_date": "2026-12-03",
-              "show_time": "19:30:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/2th-a-brief-memoir-a-neck-of-the-woods-tickets/14446854"
-            },
             {
               "artist": "Buzzed Lightbeer/ Bloodsugar/ Leer/ For Horses",
               "show_date": "2026-12-04",
@@ -630,11 +616,11 @@
               "ticket_url": "https://www.ticketweb.com/event/sleepyhead-neck-of-the-woods-tickets/14452364"
             },
             {
-              "artist": "Slow Joy/ aWannabe/ TBA",
+              "artist": "Slow Joy/ aWannabe/ Trip Dive",
               "show_date": "2026-12-05",
               "show_time": "20:00:00",
               "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/slow-joy-awannabe-tba-neck-of-the-woods-tickets/14391834"
+              "ticket_url": "https://www.ticketweb.com/event/slow-joy-awannabe-trip-dive-neck-of-the-woods-tickets/14391834"
             },
             {
               "artist": "my point of you/ Star 99/ Grad Nite/16-millimeter shrine",
@@ -691,6 +677,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227304"
+            },
+            {
+              "artist": "Open Mic Night",
+              "show_date": "2026-12-16",
+              "show_time": "19:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-the-woods-tickets/14032684"
             }
           ]
         }
