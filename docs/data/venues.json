@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:49:35.115458+00:00",
+  "generated_at": "2026-12-05T15:36:28.069055+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 89,
+          "show_count": 88,
           "shows": [
-            {
-              "artist": "Nirosta Steel",
-              "show_date": "2026-12-04",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/nirosta-steel-the-independent-tickets/14372924"
-            },
             {
               "artist": "Dragon Smoke",
               "show_date": "2026-12-05",
@@ -104,6 +97,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/labiahead-california-tour-the-independent-tickets/14320784"
+            },
+            {
+              "artist": "Labiahead - California Tour 2026 - 2 Nights!",
+              "show_date": "2026-12-16",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/labiahead-california-tour-the-independent-tickets/14339454"
             }
           ]
         },
@@ -250,13 +250,6 @@
           "show_count": 17,
           "shows": [
             {
-              "artist": "John Zorn",
-              "show_date": "2026-12-06",
-              "show_time": "16:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pobv"
-            },
-            {
               "artist": "The Strike",
               "show_date": "2026-12-09",
               "show_time": "20:00:00",
@@ -332,6 +325,15 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-U36"
+            },
+            {
+              "artist": "LSD and The Search For God",
+              "show_date": "2027-01-14",
+              "show_time": "20:00:00",
+              "support_acts": [
+                "Cryogeyser"
+              ],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Qo"
             }
           ]
         },
@@ -500,17 +502,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 39,
+          "show_count": 40,
           "shows": [
-            {
-              "artist": "Nightmare of You",
-              "show_date": "2026-12-04",
-              "show_time": "21:00:00",
-              "support_acts": [
-                "Anthony Family"
-              ],
-              "ticket_url": "https://www.ticketweb.com/event/nightmare-of-you-anthony-family-brick-and-mortar-music-hall-tickets/14284994"
-            },
             {
               "artist": "Tommy Fleece + Reserv",
               "show_date": "2026-12-05",
@@ -587,6 +580,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music-hall-tickets/14380444"
+            },
+            {
+              "artist": "Nueve Lio",
+              "show_date": "2026-12-19",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music-hall-tickets/14380454"
             }
           ]
         },
@@ -599,22 +599,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 33,
+          "show_count": 31,
           "shows": [
-            {
-              "artist": "Buzzed Lightbeer/ Bloodsugar/ Leer/ For Horses",
-              "show_date": "2026-12-04",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/buzzed-lightbeer-bloodsugar-leer-for-neck-of-the-woods-tickets/14439724"
-            },
-            {
-              "artist": "Sleepyhead",
-              "show_date": "2026-12-04",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/sleepyhead-neck-of-the-woods-tickets/14452364"
-            },
             {
               "artist": "Slow Joy/ aWannabe/ Trip Dive",
               "show_date": "2026-12-05",
@@ -684,6 +670,20 @@
               "show_time": "19:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-the-woods-tickets/14032684"
+            },
+            {
+              "artist": "Big Bad Bitchfest 3 (Night 1)",
+              "show_date": "2026-12-18",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/big-bad-bitchfest-3-night-neck-of-the-woods-tickets/15055673"
+            },
+            {
+              "artist": "CONCISION/ Almost November/ State of Reliance/ Swanblood/ Paper Cranes",
+              "show_date": "2026-12-18",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/concision-almost-november-state-of-neck-of-the-woods-tickets/15064153"
             }
           ]
         }
