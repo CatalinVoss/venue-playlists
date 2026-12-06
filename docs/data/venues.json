@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:36:28.069055+00:00",
+  "generated_at": "2026-12-06T15:38:28.511609+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 88,
+          "show_count": 89,
           "shows": [
-            {
-              "artist": "Dragon Smoke",
-              "show_date": "2026-12-05",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/dragon-smoke-the-independent-tickets/14242194"
-            },
             {
               "artist": "Fireworks",
               "show_date": "2026-12-06",
@@ -104,6 +97,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/labiahead-california-tour-the-independent-tickets/14339454"
+            },
+            {
+              "artist": "The Polish Ambassador",
+              "show_date": "2026-12-17",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/the-polish-ambassador-the-independent-tickets/14368804"
             }
           ]
         },
@@ -502,15 +502,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 40,
+          "show_count": 39,
           "shows": [
-            {
-              "artist": "Tommy Fleece + Reserv",
-              "show_date": "2026-12-05",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/tommy-fleece-reserv-brick-and-mortar-music-hall-tickets/14307074"
-            },
             {
               "artist": "Geordie Kieffer",
               "show_date": "2026-12-06",
@@ -587,6 +580,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music-hall-tickets/14380454"
+            },
+            {
+              "artist": "Nueve Lio",
+              "show_date": "2026-12-20",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music-hall-tickets/14402964"
             }
           ]
         },
@@ -599,15 +599,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 31,
+          "show_count": 30,
           "shows": [
-            {
-              "artist": "Slow Joy/ aWannabe/ Trip Dive",
-              "show_date": "2026-12-05",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/slow-joy-awannabe-trip-dive-neck-of-the-woods-tickets/14391834"
-            },
             {
               "artist": "my point of you/ Star 99/ Grad Nite/16-millimeter shrine",
               "show_date": "2026-12-06",
@@ -684,6 +677,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/concision-almost-november-state-of-neck-of-the-woods-tickets/15064153"
+            },
+            {
+              "artist": "The Richie Cunning & DJBADDJ Holiday Special Year 2",
+              "show_date": "2026-12-19",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/the-richie-cunning-djbaddj-neck-of-the-woods-tickets/14402234"
             }
           ]
         }

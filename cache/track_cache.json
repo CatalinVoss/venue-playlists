@@ -8817,5 +8817,22 @@
       "name": "Soft Kissing Hour",
       "artist": "Nat & Alex Wolff"
     }
+  ],
+  "Iceage": [
+    {
+      "uri": "spotify:track:4lEJapZQnt8pVnfiJ8ObT4",
+      "name": "Star",
+      "artist": "Iceage"
+    },
+    {
+      "uri": "spotify:track:2LQhEn8usQ8va0aPdLRnWX",
+      "name": "No Fear",
+      "artist": "Iceage"
+    },
+    {
+      "uri": "spotify:track:1OKEovgANHx7PdQqiwMznj",
+      "name": "Ember",
+      "artist": "Iceage"
+    }
   ]
 }
