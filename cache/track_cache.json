@@ -8834,5 +8834,127 @@
       "name": "Ember",
       "artist": "Iceage"
     }
-  ]
+  ],
+  "Parlor Greens": [
+    {
+      "uri": "spotify:track:4u6uXWRZBF5FNblo8N2HAL",
+      "name": "Jolene",
+      "artist": "Parlor Greens"
+    },
+    {
+      "uri": "spotify:track:2oSpQ3cgDSgr4UandAH11l",
+      "name": "Everyday Will Be Like A Holiday",
+      "artist": "Parlor Greens"
+    },
+    {
+      "uri": "spotify:track:4dKHxeucczcnTjq6d2CO8r",
+      "name": "Red Dog",
+      "artist": "Parlor Greens"
+    }
+  ],
+  "Bayaan": [
+    {
+      "uri": "spotify:track:0q4442eIt44kTWEhkoTlh8",
+      "name": "Safar",
+      "artist": "Bayaan"
+    },
+    {
+      "uri": "spotify:track:40jsTy1VmzPMcSZmoLfePv",
+      "name": "Sapna",
+      "artist": "Bayaan"
+    },
+    {
+      "uri": "spotify:track:4oCTM69iwv8RCG0hELsmjr",
+      "name": "Maand - Acoustic",
+      "artist": "Bayaan"
+    }
+  ],
+  "Gus Dapperton": [
+    {
+      "uri": "spotify:track:4rOM11Me71Szv8BD7ILpxr",
+      "name": "Post Humorous",
+      "artist": "Gus Dapperton"
+    },
+    {
+      "uri": "spotify:track:6uWstgXnQXfnAtcowLb9mf",
+      "name": "I'm On Fire",
+      "artist": "Gus Dapperton"
+    },
+    {
+      "uri": "spotify:track:6CjejdRVV6I4MbDJkNKqJ6",
+      "name": "Queen",
+      "artist": "Gus Dapperton"
+    }
+  ],
+  "Destroyer": [],
+  "Jason Lytle": [
+    {
+      "uri": "spotify:track:2Va8KZYtEkQdkBVrTRXIEI",
+      "name": "Yours Truly, The Commuter",
+      "artist": "Jason Lytle"
+    },
+    {
+      "uri": "spotify:track:0lolAZuxPRjxr7hBFqeZBb",
+      "name": "Ghost Of My Old Dog",
+      "artist": "Jason Lytle"
+    },
+    {
+      "uri": "spotify:track:05DUmbGzW5JdNNKGsQfUYG",
+      "name": "I Am Lost (And The Moment Cannot Last)",
+      "artist": "Jason Lytle"
+    }
+  ],
+  "CAPYAC": [
+    {
+      "uri": "spotify:track:5kchsY0GkXoFF1o7GnC43p",
+      "name": "Speedracer",
+      "artist": "CAPYAC"
+    },
+    {
+      "uri": "spotify:track:43KmpKizI9l7c3uLihWj8T",
+      "name": "This Tether",
+      "artist": "CAPYAC"
+    },
+    {
+      "uri": "spotify:track:4MD2E8GWu4jJnkyi05mK8W",
+      "name": "U Know Y",
+      "artist": "CAPYAC"
+    }
+  ],
+  "Carpool Tunnel": [
+    {
+      "uri": "spotify:track:1YNU2HLZkOogyYYi7g7P4O",
+      "name": "Empty Faces",
+      "artist": "Carpool Tunnel"
+    },
+    {
+      "uri": "spotify:track:3Bxmc2ec9WnZODCDkeIejr",
+      "name": "Dreaming Still",
+      "artist": "Carpool Tunnel"
+    },
+    {
+      "uri": "spotify:track:5fLEXP1VOCVZihtvca0SC6",
+      "name": "Drought",
+      "artist": "Carpool Tunnel"
+    }
+  ],
+  "Golden Cats": [
+    {
+      "uri": "spotify:track:0VNuumayyNt2jEgJpEQNUK",
+      "name": "Sheer - Shadow",
+      "artist": "Golden Cats"
+    },
+    {
+      "uri": "spotify:track:67D99SbwhU1cHvIuKghZti",
+      "name": "Sheer - Light",
+      "artist": "Golden Cats"
+    },
+    {
+      "uri": "spotify:track:2KTd80uMbYRM83LY5OtYNM",
+      "name": "Night Walks",
+      "artist": "Golden Cats"
+    }
+  ],
+  "Rocco \u2014 The Comedy Romantic Tour (Pt. 1)": [],
+  "TRIPLE SHOT OF ROCK": []
 }

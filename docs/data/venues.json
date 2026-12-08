@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:38:28.511609+00:00",
+  "generated_at": "2026-12-08T18:22:42.315717+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,24 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 89,
+          "show_count": 91,
           "shows": [
-            {
-              "artist": "Fireworks",
-              "show_date": "2026-12-06",
-              "show_time": "20:00:00",
-              "support_acts": [
-                "Stateside"
-              ],
-              "ticket_url": "https://www.ticketweb.com/event/fireworks-the-independent-tickets/14256724"
-            },
-            {
-              "artist": "Lazer Dim 700",
-              "show_date": "2026-12-07",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/lazer-dim-700-the-independent-tickets/14404834"
-            },
             {
               "artist": "Wishy",
               "show_date": "2026-12-08",
@@ -104,6 +88,20 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/the-polish-ambassador-the-independent-tickets/14368804"
+            },
+            {
+              "artist": "Petey USA",
+              "show_date": "2026-12-18",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/petey-usa-the-independent-tickets/14323854"
+            },
+            {
+              "artist": "The Emo Night Tour",
+              "show_date": "2026-12-19",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/the-emo-night-tour-the-independent-tickets/14411134"
             }
           ]
         },
@@ -150,15 +148,8 @@
           "cover": "assets/covers/the-chapel-sf.jpg",
           "calendar_url": "https://thechapelsf.com/music/",
           "stale": false,
-          "show_count": 13,
+          "show_count": 12,
           "shows": [
-            {
-              "artist": "Buck Meek",
-              "show_date": "2026-12-07",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x3v-"
-            },
             {
               "artist": "Chuck Prophet",
               "show_date": "2026-12-26",
@@ -235,6 +226,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA748o"
+            },
+            {
+              "artist": "TMOTV: The Music of Tom Verlaine",
+              "show_date": "2027-03-19",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7OAA"
             }
           ]
         },
@@ -346,7 +344,7 @@
           "cover": "assets/covers/swedish-american-hall-sf.jpg",
           "calendar_url": "https://swedishamericanhall.com/",
           "stale": false,
-          "show_count": 6,
+          "show_count": 8,
           "shows": [
             {
               "artist": "Why?",
@@ -370,11 +368,25 @@
               "ticket_url": "https://www.ticketweb.com/event/the-arcadian-wild-swedish-american-hall-tickets/14348954"
             },
             {
+              "artist": "Destroyer",
+              "show_date": "2027-02-21",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/destroyer-solo-swedish-american-hall-tickets/15081903"
+            },
+            {
               "artist": "Cut Worms",
               "show_date": "2027-02-22",
               "show_time": "19:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/cut-worms-solo-swedish-american-hall-tickets/14379044"
+            },
+            {
+              "artist": "Jason Lytle",
+              "show_date": "2027-02-28",
+              "show_time": "18:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/jason-lytle-the-sophtware-slump-swedish-american-hall-tickets/15091103"
             },
             {
               "artist": "Sarah Julia",
@@ -401,15 +413,8 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 16,
+          "show_count": 15,
           "shows": [
-            {
-              "artist": "Squirrel Nut Zippers",
-              "show_date": "2026-12-06",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/an-evening-with-squirrel-nut-bimbos-365-club-tickets/14205624"
-            },
             {
               "artist": "Sasha Alex Sloan",
               "show_date": "2026-12-08",
@@ -490,6 +495,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/marian-hill-act-two-the-bimbos-365-club-tickets/14312474"
+            },
+            {
+              "artist": "Christian Kuria",
+              "show_date": "2027-03-10",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/christian-kuria-east-tour-bimbos-365-club-tickets/14303804"
             }
           ]
         },
@@ -502,15 +514,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 39,
+          "show_count": 42,
           "shows": [
-            {
-              "artist": "Geordie Kieffer",
-              "show_date": "2026-12-06",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/geordie-kieffer-brick-mortar-music-hall-tickets/14292004?REFERRAL_ID=tmfeed"
-            },
             {
               "artist": "Kumo 99, Begging Dog",
               "show_date": "2026-12-08",
@@ -530,7 +535,7 @@
               "show_date": "2026-12-10",
               "show_time": "20:00:00",
               "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/sam-quealy-brick-and-mortar-music-hall-tickets/14260854"
+              "ticket_url": "https://www.ticketweb.com/event/sam-quealy-discnogirl-brick-and-mortar-music-hall-tickets/14260854"
             },
             {
               "artist": "The Official Santa Con SF Bar Crawl",
@@ -587,6 +592,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/nueve-lio-night-brick-and-mortar-music-hall-tickets/14402964"
+            },
+            {
+              "artist": "Torpedo Wharf + Otoliths + Send for Help",
+              "show_date": "2026-12-22",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/torpedo-wharf-otoliths-brick-and-mortar-music-hall-tickets/15067973"
             }
           ]
         },
@@ -599,15 +611,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 30,
+          "show_count": 31,
           "shows": [
-            {
-              "artist": "my point of you/ Star 99/ Grad Nite/16-millimeter shrine",
-              "show_date": "2026-12-06",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/my-point-of-you-star-neck-of-the-woods-tickets/14421044"
-            },
             {
               "artist": "Karaoke Tuesday",
               "show_date": "2026-12-08",
@@ -684,6 +689,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/the-richie-cunning-djbaddj-neck-of-the-woods-tickets/14402234"
+            },
+            {
+              "artist": "Karaoke Tuesday",
+              "show_date": "2026-12-22",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227024"
             }
           ]
         }
