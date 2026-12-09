@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:22:42.315717+00:00",
+  "generated_at": "2026-12-09T20:55:40.194043+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -15,15 +15,6 @@
           "stale": false,
           "show_count": 91,
           "shows": [
-            {
-              "artist": "Wishy",
-              "show_date": "2026-12-08",
-              "show_time": "20:00:00",
-              "support_acts": [
-                "The Umbrellas"
-              ],
-              "ticket_url": "https://www.ticketweb.com/event/wishy-the-independent-tickets/15032533"
-            },
             {
               "artist": "feeble little horse",
               "show_date": "2026-12-09",
@@ -102,6 +93,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/the-emo-night-tour-the-independent-tickets/14411134"
+            },
+            {
+              "artist": "Ray and Paul",
+              "show_date": "2026-12-23",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/ray-and-paul-the-independent-tickets/14380014"
             }
           ]
         },
@@ -114,7 +112,7 @@
           "cover": "assets/covers/rickshaw-stop-sf.jpg",
           "calendar_url": "https://rickshawstop.com/calendar/",
           "stale": false,
-          "show_count": 3,
+          "show_count": 4,
           "shows": [
             {
               "artist": "Oliver Hazard",
@@ -131,10 +129,19 @@
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvbkA"
             },
             {
+              "artist": "Emo Nite",
+              "show_date": "2026-12-19",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw7_"
+            },
+            {
               "artist": "Sadurn",
               "show_date": "2027-03-26",
               "show_time": "21:00:00",
-              "support_acts": [],
+              "support_acts": [
+                "Emily Yacina"
+              ],
               "ticket_url": "https://www.ticketmaster.com/sadurn-the-underworld-us-tour-san-francisco-california-03-26-2027/event/1C00654DD4E36280"
             }
           ]
@@ -344,15 +351,8 @@
           "cover": "assets/covers/swedish-american-hall-sf.jpg",
           "calendar_url": "https://swedishamericanhall.com/",
           "stale": false,
-          "show_count": 8,
+          "show_count": 7,
           "shows": [
-            {
-              "artist": "Why?",
-              "show_date": "2026-12-08",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/why-with-kitty-ray-sold-swedish-american-hall-tickets/15003283"
-            },
             {
               "artist": "Taba Chake (POSTPONED)",
               "show_date": "2026-12-31",
@@ -413,15 +413,8 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 15,
+          "show_count": 14,
           "shows": [
-            {
-              "artist": "Sasha Alex Sloan",
-              "show_date": "2026-12-08",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/an-evening-with-sasha-alex-bimbos-365-club-tickets/14360274"
-            },
             {
               "artist": "JD McPherson",
               "show_date": "2026-12-13",
@@ -502,6 +495,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/christian-kuria-east-tour-bimbos-365-club-tickets/14303804"
+            },
+            {
+              "artist": "Winyah",
+              "show_date": "2027-03-21",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI88"
             }
           ]
         },
@@ -514,17 +514,10 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 42,
+          "show_count": 43,
           "shows": [
             {
-              "artist": "Kumo 99, Begging Dog",
-              "show_date": "2026-12-08",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/kumo-99-begging-dog-brick-and-mortar-music-hall-tickets/14341324"
-            },
-            {
-              "artist": "Father of Peace",
+              "artist": "Roe Kapara",
               "show_date": "2026-12-09",
               "show_time": "20:00:00",
               "support_acts": [],
@@ -599,6 +592,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/torpedo-wharf-otoliths-brick-and-mortar-music-hall-tickets/15067973"
+            },
+            {
+              "artist": "C Breezy Quartet, Taco Mosh, PVJR",
+              "show_date": "2026-12-27",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/-c-breezy-quartet-taco-brick-and-mortar-music-hall-tickets/15090473"
             }
           ]
         },
@@ -613,13 +613,6 @@
           "stale": false,
           "show_count": 31,
           "shows": [
-            {
-              "artist": "Karaoke Tuesday",
-              "show_date": "2026-12-08",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227394"
-            },
             {
               "artist": "Open Mic Night",
               "show_date": "2026-12-09",
@@ -696,6 +689,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227024"
+            },
+            {
+              "artist": "Karaoke Tuesday",
+              "show_date": "2026-12-29",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227664"
             }
           ]
         }
