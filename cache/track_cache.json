@@ -9034,5 +9034,59 @@
       "name": "Buttman",
       "artist": "Gutalax"
     }
-  ]
+  ],
+  "Skyway Man": [
+    {
+      "uri": "spotify:track:1GC61YygXD1sMauZ2ZV5dc",
+      "name": "Driving to Milwaukee",
+      "artist": "Skyway Man"
+    },
+    {
+      "uri": "spotify:track:3DDjp2xDvqCDyOtL52hPjX",
+      "name": "Dinner With the Neighbor's Kids",
+      "artist": "Skyway Man"
+    },
+    {
+      "uri": "spotify:track:3RjKx1LfmBFPkAhohFl64N",
+      "name": "Packing Lunches",
+      "artist": "Skyway Man"
+    }
+  ],
+  "Bay Ledges": [
+    {
+      "uri": "spotify:track:6tdjyoaesC0pXHA7QD8oEw",
+      "name": "Fool",
+      "artist": "Bay Ledges"
+    },
+    {
+      "uri": "spotify:track:6tqdphT0cHigrt6ISaosa0",
+      "name": "swim to the buoy",
+      "artist": "Bay Ledges"
+    },
+    {
+      "uri": "spotify:track:3ibp0xXYHDRIgovMwFEZ0t",
+      "name": "Little Current",
+      "artist": "Bay Ledges"
+    }
+  ],
+  "Shot of Grace + Zeromind + Tired Grandfather": [],
+  "Martin Luke Brown": [
+    {
+      "uri": "spotify:track:3eIVoDIJJduj7HDDI5yz1V",
+      "name": "hello !",
+      "artist": "Martin Luke Brown"
+    },
+    {
+      "uri": "spotify:track:5Nkz5UpqmBJvfWmRshfp68",
+      "name": "animal",
+      "artist": "Martin Luke Brown"
+    },
+    {
+      "uri": "spotify:track:7fAjGeEGJzZHzGcNMHv276",
+      "name": "love is a black hole !",
+      "artist": "Martin Luke Brown"
+    }
+  ],
+  "almost a.m, moony": [],
+  "Sleepwalk / No Lights / Caged View": []
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:55:40.194043+00:00",
+  "generated_at": "2026-12-10T22:40:02.556140+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 91,
+          "show_count": 93,
           "shows": [
-            {
-              "artist": "feeble little horse",
-              "show_date": "2026-12-09",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/feeble-little-horse-the-independent-tickets/14244224"
-            },
             {
               "artist": "feeble little horse",
               "show_date": "2026-12-10",
@@ -100,6 +93,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/ray-and-paul-the-independent-tickets/14380014"
+            },
+            {
+              "artist": "Thievery Corporation",
+              "show_date": "2026-12-30",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/thievery-corporation-the-independent-tickets/15082963"
             }
           ]
         },
@@ -252,15 +252,8 @@
           "cover": "assets/covers/great-american-music-hall-sf.jpg",
           "calendar_url": "https://gamh.com/calendar/",
           "stale": false,
-          "show_count": 17,
+          "show_count": 16,
           "shows": [
-            {
-              "artist": "The Strike",
-              "show_date": "2026-12-09",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv9fU"
-            },
             {
               "artist": "Matt Hansen",
               "show_date": "2026-12-13",
@@ -292,7 +285,7 @@
             {
               "artist": "The Mother Hips",
               "show_date": "2026-12-20",
-              "show_time": "13:00:00",
+              "show_time": "14:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Q6"
             },
@@ -339,6 +332,13 @@
                 "Cryogeyser"
               ],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Qo"
+            },
+            {
+              "artist": "True Widow",
+              "show_date": "2027-01-19",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Q3"
             }
           ]
         },
@@ -514,15 +514,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 43,
+          "show_count": 45,
           "shows": [
-            {
-              "artist": "Roe Kapara",
-              "show_date": "2026-12-09",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/father-of-peace-brick-and-mortar-music-hall-tickets/14206324"
-            },
             {
               "artist": "Sam Quealy",
               "show_date": "2026-12-10",
@@ -599,6 +592,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/-c-breezy-quartet-taco-brick-and-mortar-music-hall-tickets/15090473"
+            },
+            {
+              "artist": "Full Circle Boys - Day 1 Tour Experience",
+              "show_date": "2027-01-08",
+              "show_time": "19:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/full-circle-boys-brick-mortar-music-hall-tickets/14418944?REFERRAL_ID=tmfeed"
             }
           ]
         },
@@ -611,15 +611,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 31,
+          "show_count": 30,
           "shows": [
-            {
-              "artist": "Open Mic Night",
-              "show_date": "2026-12-09",
-              "show_time": "19:30:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-the-woods-tickets/14032714"
-            },
             {
               "artist": "Pig City",
               "show_date": "2026-12-11",
@@ -628,11 +621,11 @@
               "ticket_url": "https://www.ticketweb.com/event/pig-city-pos-mob-straggler-neck-of-the-woods-tickets/14402334"
             },
             {
-              "artist": "Sleepwalk/ Drought/ No Lights Caged View",
+              "artist": "Sleepwalk / No Lights / Caged View",
               "show_date": "2026-12-11",
               "show_time": "20:00:00",
               "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/sleepwalk-drought-no-lights-caged-neck-of-the-woods-tickets/14315884"
+              "ticket_url": "https://www.ticketweb.com/event/sleepwalk-no-lights-neck-of-the-woods-tickets/14315884"
             },
             {
               "artist": "Daine/ Eilish Constance",
@@ -696,6 +689,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227664"
+            },
+            {
+              "artist": "Karaoke Tuesday",
+              "show_date": "2027-01-05",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227044"
             }
           ]
         }
