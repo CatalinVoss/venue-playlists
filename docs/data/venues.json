@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:40:02.556140+00:00",
+  "generated_at": "2026-12-11T23:27:40.038240+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -15,13 +15,6 @@
           "stale": false,
           "show_count": 93,
           "shows": [
-            {
-              "artist": "feeble little horse",
-              "show_date": "2026-12-10",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/feeble-little-horse-the-independent-tickets/14936023"
-            },
             {
               "artist": "THE BOBBY LEES",
               "show_date": "2026-12-11",
@@ -100,6 +93,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/thievery-corporation-the-independent-tickets/15082963"
+            },
+            {
+              "artist": "Thievery Corporation",
+              "show_date": "2026-12-31",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/thievery-corporation-the-independent-tickets/14403154"
             }
           ]
         },
@@ -112,15 +112,8 @@
           "cover": "assets/covers/rickshaw-stop-sf.jpg",
           "calendar_url": "https://rickshawstop.com/calendar/",
           "stale": false,
-          "show_count": 4,
+          "show_count": 3,
           "shows": [
-            {
-              "artist": "Oliver Hazard",
-              "show_date": "2026-12-10",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PfoA"
-            },
             {
               "artist": "Milk & Bone",
               "show_date": "2026-12-18",
@@ -514,15 +507,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 45,
+          "show_count": 44,
           "shows": [
-            {
-              "artist": "Sam Quealy",
-              "show_date": "2026-12-10",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/sam-quealy-discnogirl-brick-and-mortar-music-hall-tickets/14260854"
-            },
             {
               "artist": "The Official Santa Con SF Bar Crawl",
               "show_date": "2026-12-12",
@@ -599,6 +585,13 @@
               "show_time": "19:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/full-circle-boys-brick-mortar-music-hall-tickets/14418944?REFERRAL_ID=tmfeed"
+            },
+            {
+              "artist": "Full Circle Boys",
+              "show_date": "2027-01-08",
+              "show_time": "19:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/full-circle-boys-brick-and-mortar-music-hall-tickets/14430064"
             }
           ]
         },
