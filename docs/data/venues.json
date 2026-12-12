@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:27:40.038240+00:00",
+  "generated_at": "2026-12-12T22:08:05.245510+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 93,
+          "show_count": 92,
           "shows": [
-            {
-              "artist": "THE BOBBY LEES",
-              "show_date": "2026-12-11",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/the-bobby-lees-the-independent-tickets/14911093"
-            },
             {
               "artist": "the olllam",
               "show_date": "2026-12-12",
@@ -100,6 +93,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/thievery-corporation-the-independent-tickets/14403154"
+            },
+            {
+              "artist": "SH\u0100HERI",
+              "show_date": "2027-01-02",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/shheri-the-independent-tickets/14410004"
             }
           ]
         },
@@ -112,7 +112,7 @@
           "cover": "assets/covers/rickshaw-stop-sf.jpg",
           "calendar_url": "https://rickshawstop.com/calendar/",
           "stale": false,
-          "show_count": 3,
+          "show_count": 4,
           "shows": [
             {
               "artist": "Milk & Bone",
@@ -136,6 +136,13 @@
                 "Emily Yacina"
               ],
               "ticket_url": "https://www.ticketmaster.com/sadurn-the-underworld-us-tour-san-francisco-california-03-26-2027/event/1C00654DD4E36280"
+            },
+            {
+              "artist": "Ash",
+              "show_date": "2027-04-04",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ_g"
             }
           ]
         },
@@ -604,22 +611,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 30,
+          "show_count": 28,
           "shows": [
-            {
-              "artist": "Pig City",
-              "show_date": "2026-12-11",
-              "show_time": "19:30:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/pig-city-pos-mob-straggler-neck-of-the-woods-tickets/14402334"
-            },
-            {
-              "artist": "Sleepwalk / No Lights / Caged View",
-              "show_date": "2026-12-11",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/sleepwalk-no-lights-neck-of-the-woods-tickets/14315884"
-            },
             {
               "artist": "Daine/ Eilish Constance",
               "show_date": "2026-12-12",
@@ -689,6 +682,20 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227044"
+            },
+            {
+              "artist": "Karaoke Tuesday",
+              "show_date": "2027-01-12",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227384"
+            },
+            {
+              "artist": "Bongfather, Band of coyotes, Liam Miller band, Niantic",
+              "show_date": "2027-01-15",
+              "show_time": "19:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/bongfather-band-of-coyotes-liam-neck-of-the-woods-tickets/15064423"
             }
           ]
         }
