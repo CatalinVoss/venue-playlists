@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:08:05.245510+00:00",
+  "generated_at": "2026-12-13T21:32:32.730188+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 92,
+          "show_count": 91,
           "shows": [
-            {
-              "artist": "the olllam",
-              "show_date": "2026-12-12",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/the-olllam-the-independent-tickets/15016313"
-            },
             {
               "artist": "Swervedriver",
               "show_date": "2026-12-13",
@@ -100,6 +93,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/shheri-the-independent-tickets/14410004"
+            },
+            {
+              "artist": "Sab Star",
+              "show_date": "2027-01-06",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/sab-star-the-independent-tickets/14421644"
             }
           ]
         },
@@ -514,15 +514,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 44,
+          "show_count": 43,
           "shows": [
-            {
-              "artist": "The Official Santa Con SF Bar Crawl",
-              "show_date": "2026-12-12",
-              "show_time": "12:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/the-official-santa-con-sf-brick-and-mortar-music-hall-tickets/15056513"
-            },
             {
               "artist": "Bay Area Bands Winter Showcase",
               "show_date": "2026-12-13",
@@ -599,6 +592,13 @@
               "show_time": "19:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/full-circle-boys-brick-and-mortar-music-hall-tickets/14430064"
+            },
+            {
+              "artist": "Shot of Grace + Zeromind + Tired Grandfather",
+              "show_date": "2027-01-15",
+              "show_time": "20:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/shot-of-grace-zeromind-brick-and-mortar-music-hall-tickets/15100103"
             }
           ]
         },
@@ -611,22 +611,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 28,
+          "show_count": 26,
           "shows": [
-            {
-              "artist": "Daine/ Eilish Constance",
-              "show_date": "2026-12-12",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/daine-eilish-constance-neck-of-the-woods-tickets/15030973"
-            },
-            {
-              "artist": "AFTER PARTY FOR DAINE",
-              "show_date": "2026-12-12",
-              "show_time": "22:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/after-party-for-daine-neck-of-the-woods-tickets/15067293"
-            },
             {
               "artist": "Karaoke Tuesday",
               "show_date": "2026-12-15",
@@ -696,6 +682,20 @@
               "show_time": "19:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/bongfather-band-of-coyotes-liam-neck-of-the-woods-tickets/15064423"
+            },
+            {
+              "artist": "Karaoke Tuesday",
+              "show_date": "2027-01-19",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227014"
+            },
+            {
+              "artist": "Karaoke Tuesday",
+              "show_date": "2027-01-26",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227694"
             }
           ]
         }
