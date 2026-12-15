@@ -9101,5 +9101,200 @@
       "name": "Lasso The Moon",
       "artist": "Ashe"
     }
+  ],
+  "Combat": [
+    {
+      "uri": "spotify:track:1B0tXGz8ivweVesGziIe88",
+      "name": "Fluid Karma",
+      "artist": "Combat"
+    }
+  ],
+  "Scientist": [],
+  "The Lemon Twigs": [
+    {
+      "uri": "spotify:track:1z4mpBfMogTVDgYIFHyH8S",
+      "name": "My Golden Years",
+      "artist": "The Lemon Twigs"
+    },
+    {
+      "uri": "spotify:track:2yQZb6olDzx2fAe184gxvr",
+      "name": "Corner Of My Eye",
+      "artist": "The Lemon Twigs"
+    },
+    {
+      "uri": "spotify:track:6K59hasCshZr0qnVqtmyns",
+      "name": "In My Head",
+      "artist": "The Lemon Twigs"
+    }
+  ],
+  "The Dirty Dozen Brass Band": [
+    {
+      "uri": "spotify:track:5gIq1Qkrdw5bMbLGeaYw0q",
+      "name": "It's All Over Now",
+      "artist": "The Dirty Dozen Brass Band"
+    },
+    {
+      "uri": "spotify:track:56jMWNwEhXzatfZZmvLDLY",
+      "name": "Git Up",
+      "artist": "The Dirty Dozen Brass Band"
+    },
+    {
+      "uri": "spotify:track:17uIEy8tc2MKrBqJNJmEi4",
+      "name": "I'll Fly Away",
+      "artist": "The Dirty Dozen Brass Band"
+    }
+  ],
+  "Marty O'Reilly": [
+    {
+      "uri": "spotify:track:4ODbB4LWs2oWwEO2LXGjHx",
+      "name": "Not Like This",
+      "artist": "Marty O'Reilly"
+    },
+    {
+      "uri": "spotify:track:4sFZLGT8ojDRThND0J47RC",
+      "name": "Something I Can Feel",
+      "artist": "Marty O'Reilly"
+    },
+    {
+      "uri": "spotify:track:2QuMJI1W4rlIhADVLDKy1P",
+      "name": "The Perfectionist",
+      "artist": "Marty O'Reilly"
+    }
+  ],
+  "The Milk Carton Kids": [
+    {
+      "uri": "spotify:track:6RGGOBfNQLOvQhyl1oG2oD",
+      "name": "Michigan",
+      "artist": "The Milk Carton Kids"
+    },
+    {
+      "uri": "spotify:track:5Mg63gMas2BEboSqWi9uim",
+      "name": "A Friend Like You",
+      "artist": "The Milk Carton Kids"
+    },
+    {
+      "uri": "spotify:track:6wl5AUos9iRIO6IK4PyIDJ",
+      "name": "Charlie - Live",
+      "artist": "The Milk Carton Kids"
+    }
+  ],
+  "The Sun Ra Arkestra": [
+    {
+      "uri": "spotify:track:3lgXOTqKKPTYd0Zahmrv7p",
+      "name": "Nuclear War",
+      "artist": "Sun Ra Arkestra"
+    },
+    {
+      "uri": "spotify:track:2EMRQ44NFgek7lllTiyYJr",
+      "name": "Love In Outer Space - mixed",
+      "artist": "Sun Ra Arkestra"
+    },
+    {
+      "uri": "spotify:track:2ZxERohxRxArrG3lAfxzaF",
+      "name": "Dreaming - mixed",
+      "artist": "Sun Ra Arkestra"
+    }
+  ],
+  "Sylvie": [
+    {
+      "uri": "spotify:track:5OsQW2NKnrhS4RjDRLUfje",
+      "name": "Falls on me",
+      "artist": "Sylvie"
+    },
+    {
+      "uri": "spotify:track:5RE0AkNRkKa4T2XkuLvsSw",
+      "name": "Sylvie",
+      "artist": "Sylvie"
+    },
+    {
+      "uri": "spotify:track:02wdcm2phVbSICnvJJnyNi",
+      "name": "Not Looking Back Anymore",
+      "artist": "Sylvie"
+    }
+  ],
+  "Brainstory": [
+    {
+      "uri": "spotify:track:33QyoRmhHKADVNXnn4VgvY",
+      "name": "Mnemophobia",
+      "artist": "Brainstory"
+    },
+    {
+      "uri": "spotify:track:5hkloqRyof9EI59BWxPcQQ",
+      "name": "Dead End",
+      "artist": "Brainstory"
+    },
+    {
+      "uri": "spotify:track:5Mya4ekcEmKOluFYd8qX8Y",
+      "name": "Nobody But You",
+      "artist": "Brainstory"
+    }
+  ],
+  "Horse Vision": [
+    {
+      "uri": "spotify:track:6yOCbu1kRjLxoABaN5N6Ov",
+      "name": "Proud Of Me",
+      "artist": "Horse Vision"
+    },
+    {
+      "uri": "spotify:track:5u4C0rTo9aGye7kVMH02oL",
+      "name": "Partly Get By",
+      "artist": "Horse Vision"
+    },
+    {
+      "uri": "spotify:track:0JZ1N3dBa5WHksh5PbPeum",
+      "name": "11",
+      "artist": "Horse Vision"
+    }
+  ],
+  "Gwenifer Raymond": [
+    {
+      "uri": "spotify:track:4ereF3FYr4PXXVHEJthg7T",
+      "name": "Jack Parsons Blues",
+      "artist": "Gwenifer Raymond"
+    },
+    {
+      "uri": "spotify:track:4JPUSvRrDCQeiKj6Xh1sB5",
+      "name": "Champion Ivy",
+      "artist": "Gwenifer Raymond"
+    },
+    {
+      "uri": "spotify:track:2Hhlvp7mgd3yLUN54ygvva",
+      "name": "Bird Songs For Atomic Skies",
+      "artist": "Gwenifer Raymond"
+    }
+  ],
+  "Delicate Steve": [
+    {
+      "uri": "spotify:track:4CpLkaW3Hjr8sIKvdA5I0t",
+      "name": "I Can Fly Away",
+      "artist": "Delicate Steve"
+    },
+    {
+      "uri": "spotify:track:0I7P0p2nfgDc8QKDwktt0e",
+      "name": "Wally Wilder",
+      "artist": "Delicate Steve"
+    },
+    {
+      "uri": "spotify:track:3nGdlh77dMU377lnco1qIA",
+      "name": "Looking Glass",
+      "artist": "Delicate Steve"
+    }
+  ],
+  "Delta Sleep": [
+    {
+      "uri": "spotify:track:1ExXxnndA4qMDA0SK8KnLM",
+      "name": "The Detail",
+      "artist": "Delta Sleep"
+    },
+    {
+      "uri": "spotify:track:1zvAP1uHLSDblWvv25rtad",
+      "name": "Camp Adventure",
+      "artist": "Delta Sleep"
+    },
+    {
+      "uri": "spotify:track:5P9Ng1yxKOMGdPgGwq9FZT",
+      "name": "Planet Fantastic",
+      "artist": "Delta Sleep"
+    }
   ]
 }

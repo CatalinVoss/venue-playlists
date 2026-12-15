@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:32:32.730188+00:00",
+  "generated_at": "2026-12-15T01:39:16.523866+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,24 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 91,
+          "show_count": 89,
           "shows": [
-            {
-              "artist": "Swervedriver",
-              "show_date": "2026-12-13",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/swervedriver-raise-at-35-the-independent-tickets/14914723"
-            },
-            {
-              "artist": "Willi Carlisle",
-              "show_date": "2026-12-14",
-              "show_time": "20:00:00",
-              "support_acts": [
-                "Amelia Day"
-              ],
-              "ticket_url": "https://www.ticketweb.com/event/willi-carlisle-the-independent-tickets/14249684"
-            },
             {
               "artist": "Labiahead - California Tour 2026 - 2 Nights!",
               "show_date": "2026-12-15",
@@ -100,6 +84,22 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/sab-star-the-independent-tickets/14421644"
+            },
+            {
+              "artist": "Live on the Stoop",
+              "show_date": "2027-01-07",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/live-on-the-stoop-the-independent-tickets/14316534"
+            },
+            {
+              "artist": "Com Truise",
+              "show_date": "2027-01-08",
+              "show_time": "21:00:00",
+              "support_acts": [
+                "Matthew Dear"
+              ],
+              "ticket_url": "https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-the-independent-tickets/14244884"
             }
           ]
         },
@@ -112,7 +112,7 @@
           "cover": "assets/covers/rickshaw-stop-sf.jpg",
           "calendar_url": "https://rickshawstop.com/calendar/",
           "stale": false,
-          "show_count": 4,
+          "show_count": 5,
           "shows": [
             {
               "artist": "Milk & Bone",
@@ -127,6 +127,16 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw7_"
+            },
+            {
+              "artist": "Combat",
+              "show_date": "2027-03-18",
+              "show_time": "20:00:00",
+              "support_acts": [
+                "Chris Farren",
+                "Hey, Ily"
+              ],
+              "ticket_url": "https://www.ticketmaster.com/combat-san-francisco-california-03-18-2027/event/1C00658BD1345297"
             },
             {
               "artist": "Sadurn",
@@ -155,7 +165,7 @@
           "cover": "assets/covers/the-chapel-sf.jpg",
           "calendar_url": "https://thechapelsf.com/music/",
           "stale": false,
-          "show_count": 12,
+          "show_count": 25,
           "shows": [
             {
               "artist": "Chuck Prophet",
@@ -163,6 +173,27 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA77jA"
+            },
+            {
+              "artist": "Scientist",
+              "show_date": "2026-12-30",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeFf"
+            },
+            {
+              "artist": "The Lemon Twigs",
+              "show_date": "2026-12-31",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7kp"
+            },
+            {
+              "artist": "The Dirty Dozen Brass Band",
+              "show_date": "2027-01-02",
+              "show_time": "20:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7k9"
             },
             {
               "artist": "The Loved Ones",
@@ -219,27 +250,6 @@
               "show_time": "20:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7p4v"
-            },
-            {
-              "artist": "Rebirth Brass Band",
-              "show_date": "2027-02-09",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZY06"
-            },
-            {
-              "artist": "Helena Deland",
-              "show_date": "2027-03-18",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA748o"
-            },
-            {
-              "artist": "TMOTV: The Music of Tom Verlaine",
-              "show_date": "2027-03-19",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7OAA"
             }
           ]
         },
@@ -252,15 +262,8 @@
           "cover": "assets/covers/great-american-music-hall-sf.jpg",
           "calendar_url": "https://gamh.com/calendar/",
           "stale": false,
-          "show_count": 16,
+          "show_count": 15,
           "shows": [
-            {
-              "artist": "Matt Hansen",
-              "show_date": "2026-12-13",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70UoJ"
-            },
             {
               "artist": "82MAJOR",
               "show_date": "2026-12-17",
@@ -339,6 +342,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Q3"
+            },
+            {
+              "artist": "AJJ",
+              "show_date": "2027-02-04",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4QK"
             }
           ]
         },
@@ -413,17 +423,8 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 14,
+          "show_count": 13,
           "shows": [
-            {
-              "artist": "JD McPherson",
-              "show_date": "2026-12-13",
-              "show_time": "20:00:00",
-              "support_acts": [
-                "Melissa Carper"
-              ],
-              "ticket_url": "https://www.ticketweb.com/event/jd-mcpherson-socks-bimbos-365-club-tickets/14303734"
-            },
             {
               "artist": "Pokey LaFarge",
               "show_date": "2026-12-16",
@@ -502,6 +503,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI88"
+            },
+            {
+              "artist": "Winyah",
+              "show_date": "2027-03-21",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/winyah-bimbos-365-club-tickets/15071353"
             }
           ]
         },
@@ -514,15 +522,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 43,
+          "show_count": 42,
           "shows": [
-            {
-              "artist": "Bay Area Bands Winter Showcase",
-              "show_date": "2026-12-13",
-              "show_time": "19:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/bay-area-bands-winter-showcase-brick-and-mortar-music-hall-tickets/15065073"
-            },
             {
               "artist": "Soos + benten",
               "show_date": "2026-12-15",
@@ -599,6 +600,13 @@
               "show_time": "20:30:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/shot-of-grace-zeromind-brick-and-mortar-music-hall-tickets/15100103"
+            },
+            {
+              "artist": "La Reezy \u2014Skiddle Bandana Tour",
+              "show_date": "2027-01-16",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/la-reezy-skiddle-bandana-tour-brick-and-mortar-music-hall-tickets/14221534"
             }
           ]
         },
@@ -611,7 +619,7 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 26,
+          "show_count": 27,
           "shows": [
             {
               "artist": "Karaoke Tuesday",
