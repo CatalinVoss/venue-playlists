@@ -9296,5 +9296,63 @@
       "name": "Planet Fantastic",
       "artist": "Delta Sleep"
     }
+  ],
+  "Pete Yorn": [
+    {
+      "uri": "spotify:track:0Vx453PGDgPnTCJuVMQXXY",
+      "name": "Life On a Chain",
+      "artist": "Pete Yorn"
+    },
+    {
+      "uri": "spotify:track:2QC2OVBBadAsBIJDDjyoG9",
+      "name": "Strange Condition",
+      "artist": "Pete Yorn"
+    },
+    {
+      "uri": "spotify:track:50QXlf2qM07oyG879prKKX",
+      "name": "Just Another",
+      "artist": "Pete Yorn"
+    }
+  ],
+  "Clap Your Hands Say Yeah": [
+    {
+      "uri": "spotify:track:57rAvblBMBmdPBugRF1T77",
+      "name": "The Skin of My Yellow Country Teeth",
+      "artist": "Clap Your Hands Say Yeah"
+    },
+    {
+      "uri": "spotify:track:6bl35lCr75lAkp7gY92EAL",
+      "name": "Late Wish",
+      "artist": "Clap Your Hands Say Yeah"
+    },
+    {
+      "uri": "spotify:track:1IbJly2kHiypBX5afabwmG",
+      "name": "Over and over Again (Lost and Found)",
+      "artist": "Clap Your Hands Say Yeah"
+    }
+  ],
+  "Under The Rug": [
+    {
+      "uri": "spotify:track:5MN8HNKP5oPCLf7xdJNHNl",
+      "name": "Lonesome & Mad",
+      "artist": "Under The Rug"
+    }
+  ],
+  "Bungalow Collect": [
+    {
+      "uri": "spotify:track:5LtBbTHxVQhdotXtA6NXJ6",
+      "name": "How I Love",
+      "artist": "Bungalow Collect"
+    },
+    {
+      "uri": "spotify:track:4XhSbQdyDPtwo6uCSkpWz1",
+      "name": "Tell Me Where To Go",
+      "artist": "Bungalow Collect"
+    },
+    {
+      "uri": "spotify:track:2g1D2NwSKO3zuvlWh2421a",
+      "name": "It Takes 2",
+      "artist": "Bungalow Collect"
+    }
   ]
 }

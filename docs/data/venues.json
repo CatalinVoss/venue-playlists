@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:39:16.523866+00:00",
+  "generated_at": "2026-12-16T02:18:41.522343+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 89,
+          "show_count": 90,
           "shows": [
-            {
-              "artist": "Labiahead - California Tour 2026 - 2 Nights!",
-              "show_date": "2026-12-15",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/labiahead-california-tour-the-independent-tickets/14320784"
-            },
             {
               "artist": "Labiahead - California Tour 2026 - 2 Nights!",
               "show_date": "2026-12-16",
@@ -100,6 +93,13 @@
                 "Matthew Dear"
               ],
               "ticket_url": "https://www.ticketweb.com/event/com-truise-b2b-matthew-dear-the-independent-tickets/14244884"
+            },
+            {
+              "artist": "Scott Pemberton + The Westones + Boot Juice",
+              "show_date": "2027-01-09",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/scott-pemberton-the-westones-the-independent-tickets/14372974"
             }
           ]
         },
@@ -522,15 +522,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 42,
+          "show_count": 43,
           "shows": [
-            {
-              "artist": "Soos + benten",
-              "show_date": "2026-12-15",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/soos-benten-brick-and-mortar-music-hall-tickets/14409364"
-            },
             {
               "artist": "rexv2 \u2014 Baby Houston Tour",
               "show_date": "2026-12-16",
@@ -607,6 +600,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/la-reezy-skiddle-bandana-tour-brick-and-mortar-music-hall-tickets/14221534"
+            },
+            {
+              "artist": "Lightris & Ekebabyy",
+              "show_date": "2027-01-22",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/lightris-ekebabyy-brick-and-mortar-music-hall-tickets/15055803"
             }
           ]
         },
@@ -619,15 +619,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 27,
+          "show_count": 26,
           "shows": [
-            {
-              "artist": "Karaoke Tuesday",
-              "show_date": "2026-12-15",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227304"
-            },
             {
               "artist": "Open Mic Night",
               "show_date": "2026-12-16",
@@ -704,6 +697,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227694"
+            },
+            {
+              "artist": "Karaoke Tuesday",
+              "show_date": "2027-02-02",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227054"
             }
           ]
         }
