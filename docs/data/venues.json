@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:18:41.522343+00:00",
+  "generated_at": "2026-12-16T17:13:13.664594+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,7 +13,7 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 90,
+          "show_count": 91,
           "shows": [
             {
               "artist": "Labiahead - California Tour 2026 - 2 Nights!",
