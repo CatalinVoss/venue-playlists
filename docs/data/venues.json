@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:13:13.664594+00:00",
+  "generated_at": "2026-12-17T13:00:54.206769+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -15,13 +15,6 @@
           "stale": false,
           "show_count": 91,
           "shows": [
-            {
-              "artist": "Labiahead - California Tour 2026 - 2 Nights!",
-              "show_date": "2026-12-16",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/labiahead-california-tour-the-independent-tickets/14339454"
-            },
             {
               "artist": "The Polish Ambassador",
               "show_date": "2026-12-17",
@@ -100,6 +93,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/scott-pemberton-the-westones-the-independent-tickets/14372974"
+            },
+            {
+              "artist": "An Evening With Karl Denson's AfroSonic",
+              "show_date": "2027-01-13",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/an-evening-with-karl-densons-the-independent-tickets/14436024"
             }
           ]
         },
@@ -165,8 +165,22 @@
           "cover": "assets/covers/the-chapel-sf.jpg",
           "calendar_url": "https://thechapelsf.com/music/",
           "stale": false,
-          "show_count": 25,
+          "show_count": 27,
           "shows": [
+            {
+              "artist": "RAMONES X",
+              "show_date": "2026-12-19",
+              "show_time": "20:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA77jd"
+            },
+            {
+              "artist": "RAMONES X",
+              "show_date": "2026-12-20",
+              "show_time": "20:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA77j7"
+            },
             {
               "artist": "Chuck Prophet",
               "show_date": "2026-12-26",
@@ -236,20 +250,6 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv3Fo"
-            },
-            {
-              "artist": "Ty Segall",
-              "show_date": "2027-01-29",
-              "show_time": "20:30:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kfw"
-            },
-            {
-              "artist": "Ty Segall",
-              "show_date": "2027-01-30",
-              "show_time": "20:30:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7p4v"
             }
           ]
         },
@@ -361,7 +361,7 @@
           "cover": "assets/covers/swedish-american-hall-sf.jpg",
           "calendar_url": "https://swedishamericanhall.com/",
           "stale": false,
-          "show_count": 7,
+          "show_count": 9,
           "shows": [
             {
               "artist": "Taba Chake (POSTPONED)",
@@ -396,7 +396,7 @@
               "show_date": "2027-02-28",
               "show_time": "18:30:00",
               "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/jason-lytle-the-sophtware-slump-swedish-american-hall-tickets/15091103"
+              "ticket_url": "https://www.ticketweb.com/event/jason-lytle-swedish-american-hall-tickets/15091103"
             },
             {
               "artist": "Sarah Julia",
@@ -411,6 +411,20 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/meldrop-swedish-american-hall-tickets/15079653"
+            },
+            {
+              "artist": "David J",
+              "show_date": "2027-04-01",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/david-j-swedish-american-hall-tickets/15105633"
+            },
+            {
+              "artist": "Brennan Wedl",
+              "show_date": "2027-04-08",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/brennan-wedl-swedish-american-hall-tickets/15108073"
             }
           ]
         },
@@ -423,22 +437,8 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 13,
+          "show_count": 11,
           "shows": [
-            {
-              "artist": "Pokey LaFarge",
-              "show_date": "2026-12-16",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_oM"
-            },
-            {
-              "artist": "Pokey LaFarge",
-              "show_date": "2026-12-16",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/pokey-lafarge-bimbos-365-club-tickets/14903433"
-            },
             {
               "artist": "Shaun Cassidy - UNWRAPPED: Songs & Stories For The Holidays",
               "show_date": "2026-12-19",
@@ -510,6 +510,15 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/winyah-bimbos-365-club-tickets/15071353"
+            },
+            {
+              "artist": "Snail Mail",
+              "show_date": "2027-03-22",
+              "show_time": "20:00:00",
+              "support_acts": [
+                "Greg Mendez"
+              ],
+              "ticket_url": "https://www.ticketweb.com/event/snail-mail-greg-mendez-bimbos-365-club-tickets/15067453"
             }
           ]
         },
@@ -522,15 +531,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 43,
+          "show_count": 42,
           "shows": [
-            {
-              "artist": "rexv2 \u2014 Baby Houston Tour",
-              "show_date": "2026-12-16",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/rexv2-baby-houston-tour-brick-and-mortar-music-hall-tickets/15052713"
-            },
             {
               "artist": "Ignite",
               "show_date": "2026-12-17",
@@ -607,6 +609,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/lightris-ekebabyy-brick-and-mortar-music-hall-tickets/15055803"
+            },
+            {
+              "artist": "44phantom",
+              "show_date": "2027-01-23",
+              "show_time": "21:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/44phantom-brick-and-mortar-music-hall-tickets/14377124"
             }
           ]
         },
@@ -619,15 +628,8 @@
           "cover": "assets/covers/neck-of-the-woods-sf.jpg",
           "calendar_url": "https://www.neckofthewoodssf.com/",
           "stale": false,
-          "show_count": 26,
+          "show_count": 25,
           "shows": [
-            {
-              "artist": "Open Mic Night",
-              "show_date": "2026-12-16",
-              "show_time": "19:30:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/neck-of-the-woods-sf-neck-of-the-woods-tickets/14032684"
-            },
             {
               "artist": "Big Bad Bitchfest 3 (Night 1)",
               "show_date": "2026-12-18",
@@ -704,6 +706,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/karaoke-tuesday-neck-of-the-woods-tickets/14227054"
+            },
+            {
+              "artist": "TRIPLE SHOT OF ROCK",
+              "show_date": "2027-02-06",
+              "show_time": "20:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/triple-shot-of-rock-neck-of-the-woods-tickets/15094013"
             }
           ]
         }
