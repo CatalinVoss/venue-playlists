@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:00:54.206769+00:00",
+  "generated_at": "2026-12-18T12:43:12.018929+00:00",
   "cities": [
     {
       "name": "San Francisco",
@@ -13,15 +13,8 @@
           "cover": "assets/covers/the-independent-sf.jpg",
           "calendar_url": "https://www.theindependentsf.com/",
           "stale": false,
-          "show_count": 91,
+          "show_count": 89,
           "shows": [
-            {
-              "artist": "The Polish Ambassador",
-              "show_date": "2026-12-17",
-              "show_time": "20:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/the-polish-ambassador-the-independent-tickets/14368804"
-            },
             {
               "artist": "Petey USA",
               "show_date": "2026-12-18",
@@ -100,6 +93,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/an-evening-with-karl-densons-the-independent-tickets/14436024"
+            },
+            {
+              "artist": "mayday mae!",
+              "show_date": "2027-01-14",
+              "show_time": "20:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/mayday-mae-the-independent-tickets/14429954"
             }
           ]
         },
@@ -262,15 +262,8 @@
           "cover": "assets/covers/great-american-music-hall-sf.jpg",
           "calendar_url": "https://gamh.com/calendar/",
           "stale": false,
-          "show_count": 15,
+          "show_count": 14,
           "shows": [
-            {
-              "artist": "82MAJOR",
-              "show_date": "2026-12-17",
-              "show_time": "19:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/2026-82major-82club-out-great-american-music-hall-tickets/14355784"
-            },
             {
               "artist": "The Mother Hips",
               "show_date": "2026-12-18",
@@ -349,6 +342,13 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4QK"
+            },
+            {
+              "artist": "John Zorn",
+              "show_date": "2027-03-14",
+              "show_time": "16:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pobv"
             }
           ]
         },
@@ -396,7 +396,7 @@
               "show_date": "2027-02-28",
               "show_time": "18:30:00",
               "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/jason-lytle-swedish-american-hall-tickets/15091103"
+              "ticket_url": "https://www.ticketweb.com/event/jason-lytle-of-grandaddy-performs-swedish-american-hall-tickets/15091103"
             },
             {
               "artist": "Sarah Julia",
@@ -437,7 +437,7 @@
           "cover": "assets/covers/bimbos-365-club-sf.jpg",
           "calendar_url": "https://bimbos365club.com/",
           "stale": false,
-          "show_count": 11,
+          "show_count": 13,
           "shows": [
             {
               "artist": "Shaun Cassidy - UNWRAPPED: Songs & Stories For The Holidays",
@@ -454,6 +454,20 @@
                 "DJ Omar"
               ],
               "ticket_url": "https://www.ticketweb.com/event/new-years-eve-with-tainted-bimbos-365-club-tickets/14386334"
+            },
+            {
+              "artist": "Karlous Miller",
+              "show_date": "2027-01-16",
+              "show_time": "19:00:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/magic-lemonade-productions-presents-karlous-bimbos-365-club-tickets/15123383"
+            },
+            {
+              "artist": "Karlous Miller",
+              "show_date": "2027-01-16",
+              "show_time": "21:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketweb.com/event/magic-lemonade-productions-presents-karlous-bimbos-365-club-tickets/15123423"
             },
             {
               "artist": "Bebel Gilberto",
@@ -510,15 +524,6 @@
               "show_time": "20:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/winyah-bimbos-365-club-tickets/15071353"
-            },
-            {
-              "artist": "Snail Mail",
-              "show_date": "2027-03-22",
-              "show_time": "20:00:00",
-              "support_acts": [
-                "Greg Mendez"
-              ],
-              "ticket_url": "https://www.ticketweb.com/event/snail-mail-greg-mendez-bimbos-365-club-tickets/15067453"
             }
           ]
         },
@@ -531,15 +536,8 @@
           "cover": "assets/covers/brick-and-mortar-sf.jpg",
           "calendar_url": "https://brickandmortarmusic.com/",
           "stale": false,
-          "show_count": 42,
+          "show_count": 41,
           "shows": [
-            {
-              "artist": "Ignite",
-              "show_date": "2026-12-17",
-              "show_time": "21:00:00",
-              "support_acts": [],
-              "ticket_url": "https://www.ticketweb.com/event/ignite-year-of-the-brick-and-mortar-music-hall-tickets/14367794"
-            },
             {
               "artist": "Nueve Lio",
               "show_date": "2026-12-18",
@@ -616,6 +614,13 @@
               "show_time": "21:00:00",
               "support_acts": [],
               "ticket_url": "https://www.ticketweb.com/event/44phantom-brick-and-mortar-music-hall-tickets/14377124"
+            },
+            {
+              "artist": "Nat & Alex Wolff",
+              "show_date": "2027-01-27",
+              "show_time": "19:30:00",
+              "support_acts": [],
+              "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI7V"
             }
           ]
         },
